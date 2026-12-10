@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editors and notebooks
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Temporary outputs
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated model-ready matrices (recreate with phase 4)
+artifacts/
