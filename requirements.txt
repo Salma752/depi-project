@@ -1,0 +1,7 @@
+pandas==3.0.6
+numpy==2.4.4
+dash==4.5.2
+dash-bootstrap-components==2.0.4
+plotly==7.1.0
+Flask-Compress==1.26
+gunicorn==23.0.0
