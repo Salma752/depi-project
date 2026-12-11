@@ -1,0 +1,17 @@
+# Local environments and generated artifacts
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+/outputs/
+/models/
+/database/*.db
+/database/*.db-*
+/reports/metrics/validation_predictions.csv
+/reports/metrics/test_predictions.csv
+/reports/metrics/submission.csv
+/local_test/

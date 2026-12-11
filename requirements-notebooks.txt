@@ -1,0 +1,6 @@
+# Optional notebook tooling; validate on the local platform.
+-r requirements.txt
+jupyter>=1,<2
+ipykernel>=6,<8
+nbclient>=0.10,<1
+nbformat>=5,<6

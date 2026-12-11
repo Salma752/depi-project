@@ -1,0 +1,3 @@
+Promo2,observed_store_days,open_store_days,closed_store_days,open_rate,total_sales_observed_store_days,mean_sales_per_observed_store_day,median_sales_per_observed_store_day,total_sales_on_open_store_days,mean_sales_per_open_store_day,median_sales_per_open_store_day
+0,508031,423307,84724,0.8332306493107704,3111542628,6124.710161387789,6038.0,3111542628,7350.557935493625,6685.0
+1,509178,421085,88093,0.8269897756776609,2761637995,5423.718218383355,5478.0,2761637995,6558.386062196469,6075.0

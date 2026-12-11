@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "pages": [
+    {
+      "page": "Overview",
+      "status": "PASS"
+    },
+    {
+      "page": "Data Quality",
+      "status": "PASS"
+    },
+    {
+      "page": "Sales Trends",
+      "status": "PASS"
+    },
+    {
+      "page": "Store Analytics",
+      "status": "PASS"
+    },
+    {
+      "page": "Promotions & Holidays",
+      "status": "PASS"
+    },
+    {
+      "page": "SQL Explorer",
+      "status": "PASS"
+    },
+    {
+      "page": "Model Evaluation",
+      "status": "PASS"
+    },
+    {
+      "page": "Forecasting",
+      "status": "PASS"
+    },
+    {
+      "page": "System Health",
+      "status": "PASS"
+    }
+  ],
+  "pages_passed": 9,
+  "official_open_and_closed_live_forecasts": "PASS",
+  "what_if_closed": "PASS",
+  "sql_execution": "PASS",
+  "database_health": "PASS"
+}

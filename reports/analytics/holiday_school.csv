@@ -1,0 +1,3 @@
+SchoolHoliday,observed_store_days,open_store_days,closed_store_days,open_rate,total_sales_observed_store_days,mean_sales_per_observed_store_day,median_sales_per_observed_store_day,total_sales_on_open_store_days,mean_sales_per_open_store_day,median_sales_per_open_store_day
+0,835488,680935,154553,0.8150146979968593,4696260531,5620.97903381018,5642.0,4696260531,6896.7824109496505,6326.0
+1,181721,163457,18264,0.8994942796924956,1176920092,6476.522207119706,6197.0,1176920092,7200.181650219935,6562.0

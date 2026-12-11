@@ -1,0 +1,212 @@
+{
+  "historical_record_count": 1017209,
+  "number_of_stores": 1115,
+  "date_start": "2013-01-01",
+  "date_end": "2015-07-31",
+  "calendar_days_observed": 942,
+  "calendar_days_in_span_inclusive": 942,
+  "potential_store_days_in_calendar_span": 1050330,
+  "unobserved_store_date_pairs_in_calendar_span": 33121,
+  "duplicate_store_date_rows": 0,
+  "missing_values_by_column": {
+    "Store": 0,
+    "DayOfWeek": 0,
+    "Date": 0,
+    "Sales": 0,
+    "Customers": 0,
+    "Open": 0,
+    "Promo": 0,
+    "StateHoliday": 0,
+    "SchoolHoliday": 0,
+    "StoreType": 0,
+    "Assortment": 0,
+    "CompetitionDistance": 0,
+    "CompetitionOpenSinceMonth": 0,
+    "CompetitionOpenSinceYear": 0,
+    "Promo2": 0,
+    "Promo2SinceWeek": 0,
+    "Promo2SinceYear": 0,
+    "PromoInterval": 0,
+    "has_competition_info": 0,
+    "has_promo2_info": 0
+  },
+  "total_sales_revenue": 5873180623.0,
+  "sales_observations": 1017209,
+  "average_sales_per_observed_store_day": 5773.818972305593,
+  "open_store_days": 844392,
+  "closed_store_days": 172817,
+  "unknown_open_status_store_days": 0,
+  "open_sales_observations": 844392,
+  "average_sales_per_open_store_day": 6955.514290755952,
+  "total_historical_customer_visits": 644041755,
+  "customer_visit_observations": 1017209,
+  "sales_without_promotion": {
+    "observed_store_days": 629129,
+    "open_store_days": 467496,
+    "closed_store_days": 161633,
+    "total_sales_on_open_store_days": 2771974337.0,
+    "average_sales_per_open_store_day": 5929.407603487516,
+    "open_rate": 0.7430844866474126
+  },
+  "sales_with_promotion": {
+    "observed_store_days": 388080,
+    "open_store_days": 376896,
+    "closed_store_days": 11184,
+    "total_sales_on_open_store_days": 3101206286.0,
+    "average_sales_per_open_store_day": 8228.281239386994,
+    "open_rate": 0.9711811997526283
+  },
+  "top_performing_stores": [
+    {
+      "store": 817,
+      "average_sales_per_open_store_day": 21916.138314785374,
+      "open_store_days_in_ranking_window": 629,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 262,
+      "average_sales_per_open_store_day": 20738.620871862615,
+      "open_store_days_in_ranking_window": 757,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 1114,
+      "average_sales_per_open_store_day": 20577.783783783783,
+      "open_store_days_in_ranking_window": 629,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 251,
+      "average_sales_per_open_store_day": 19061.3008,
+      "open_store_days_in_ranking_window": 625,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 842,
+      "average_sales_per_open_store_day": 18574.79581993569,
+      "open_store_days_in_ranking_window": 622,
+      "observed_store_days": 758,
+      "date_coverage_pct": 80.46709129511677
+    },
+    {
+      "store": 513,
+      "average_sales_per_open_store_day": 18329.93799682035,
+      "open_store_days_in_ranking_window": 629,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 562,
+      "average_sales_per_open_store_day": 17979.210039630118,
+      "open_store_days_in_ranking_window": 757,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 788,
+      "average_sales_per_open_store_day": 17917.63910969793,
+      "open_store_days_in_ranking_window": 629,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 383,
+      "average_sales_per_open_store_day": 17280.5888,
+      "open_store_days_in_ranking_window": 625,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 756,
+      "average_sales_per_open_store_day": 16368.5088,
+      "open_store_days_in_ranking_window": 625,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    }
+  ],
+  "lowest_performing_stores": [
+    {
+      "store": 307,
+      "average_sales_per_open_store_day": 2681.5923566878982,
+      "open_store_days_in_ranking_window": 628,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 543,
+      "average_sales_per_open_store_day": 2809.0079872204474,
+      "open_store_days_in_ranking_window": 626,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 198,
+      "average_sales_per_open_store_day": 2870.359872611465,
+      "open_store_days_in_ranking_window": 628,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 208,
+      "average_sales_per_open_store_day": 2933.523052464229,
+      "open_store_days_in_ranking_window": 629,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 841,
+      "average_sales_per_open_store_day": 2949.974481658692,
+      "open_store_days_in_ranking_window": 627,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 254,
+      "average_sales_per_open_store_day": 2969.5072,
+      "open_store_days_in_ranking_window": 625,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 794,
+      "average_sales_per_open_store_day": 3058.9059011164272,
+      "open_store_days_in_ranking_window": 627,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 219,
+      "average_sales_per_open_store_day": 3110.0448,
+      "open_store_days_in_ranking_window": 625,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 210,
+      "average_sales_per_open_store_day": 3148.592,
+      "open_store_days_in_ranking_window": 625,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    },
+    {
+      "store": 656,
+      "average_sales_per_open_store_day": 3213.784345047923,
+      "open_store_days_in_ranking_window": 626,
+      "observed_store_days": 942,
+      "date_coverage_pct": 100.0
+    }
+  ],
+  "store_ranking_basis": "Mean sales per open store-day on common calendar dates represented for every store; this is the like-for-like ranking measure.",
+  "denominator_definitions": {
+    "total_sales_revenue": "Sum of Sales on rows actually present in the processed table; no missing Store/Date pairs are filled.",
+    "average_sales_per_observed_store_day": "Mean Sales per row with recorded Sales, including observed closed rows.",
+    "average_sales_per_open_store_day": "Mean Sales on observed rows where Open=1, including open rows with zero Sales.",
+    "open_store_days_and_closed_store_days": "Counts of observed rows classified Open=1 or Open=0; they are not counts of unique calendar dates.",
+    "total_historical_customer_visits": "Sum of recorded Customers across observed store-days; not available for future prediction.",
+    "sales_with_and_without_promotion": "The sales totals and means use observed open store-days; observed/open/closed counts and open rate are also returned."
+  }
+}

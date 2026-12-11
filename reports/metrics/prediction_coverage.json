@@ -1,0 +1,8 @@
+{
+  "test_rows": 41088,
+  "predictions": 41088,
+  "unique_test_ids": 41088,
+  "submission_rows": 41088,
+  "missing_predictions": 0,
+  "closed_test_rows": 5984
+}

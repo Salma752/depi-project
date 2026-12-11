@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "notebooks_expected": 5,
+  "notebooks_passed": 5,
+  "code_cells_executed": 108,
+  "results": [
+    {
+      "notebook": "01_data_understanding.ipynb",
+      "status": "PASS",
+      "code_cells": 33,
+      "executed_cells": 33,
+      "seconds": 5.5,
+      "error": null
+    },
+    {
+      "notebook": "02_data_cleaning.ipynb",
+      "status": "PASS",
+      "code_cells": 61,
+      "executed_cells": 61,
+      "seconds": 23.09,
+      "error": null
+    },
+    {
+      "notebook": "03_exploratory_data_analysis.ipynb",
+      "status": "PASS",
+      "code_cells": 10,
+      "executed_cells": 10,
+      "seconds": 22.42,
+      "error": null
+    },
+    {
+      "notebook": "04_preprocessing_and_feature_engineering.ipynb",
+      "status": "PASS",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "seconds": 7.64,
+      "error": null
+    },
+    {
+      "notebook": "05_machine_learning.ipynb",
+      "status": "PASS",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "seconds": 139.0,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+month_number,month_name,open_store_days,stores_represented,mean_sales_per_open_store_day,median_sales_per_open_store_day,coverage_cohort
+1,Jan,72581,934,6598.174660034995,6090.0,full_calendar_coverage_stores
+2,Feb,67208,934,6654.35699619093,6140.0,full_calendar_coverage_stores
+3,Mar,72065,934,7040.484090751405,6441.0,full_calendar_coverage_stores
+4,Apr,68505,934,7117.639909495657,6488.0,full_calendar_coverage_stores
+5,May,67225,934,7159.777240609892,6644.0,full_calendar_coverage_stores
+6,Jun,69361,934,7049.885641787171,6402.0,full_calendar_coverage_stores
+7,Jul,75831,934,6981.441574026454,6436.0,full_calendar_coverage_stores
+8,Aug,49665,934,6672.886459277157,6145.0,full_calendar_coverage_stores
+9,Sept,47792,934,6586.392325075326,6033.0,full_calendar_coverage_stores
+10,Oct,48554,934,6633.891110928039,6133.0,full_calendar_coverage_stores
+11,Nov,46845,934,7245.355235350625,6750.0,full_calendar_coverage_stores
+12,Dec,46017,934,8662.70591303214,7901.0,full_calendar_coverage_stores

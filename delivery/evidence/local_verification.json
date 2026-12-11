@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "automated_tests": 28,
+  "historical_rows": 1017209,
+  "stores": 1115,
+  "sql_tables": 3,
+  "sql_queries": 18,
+  "total_sales": 5873180623,
+  "eda_figures": 10,
+  "training_records": 798454,
+  "validation_records": 41088,
+  "selected_model": "HistGradientBoosting",
+  "validation_metrics": {
+    "MAE": 770.7427906178258,
+    "RMSE": 1126.1635941329232,
+    "RMSPE": 18.650008376706435,
+    "R2": 0.9067288376278957
+  },
+  "all_model_metrics": {
+    "SeasonalNaive": {
+      "MAE": 2165.7612441588785,
+      "RMSE": 3217.4166663287874,
+      "RMSPE": 47.56797969535801,
+      "R2": 0.23869437946652206
+    },
+    "Ridge": {
+      "MAE": 1587.018120667626,
+      "RMSE": 2144.5812491789643,
+      "RMSPE": 35.83210573854751,
+      "R2": 0.6617565224158763
+    },
+    "RandomForest": {
+      "MAE": 777.2381954591974,
+      "RMSE": 1144.878928128605,
+      "RMSPE": 18.228452476968062,
+      "R2": 0.9036029938469141
+    },
+    "HistGradientBoosting": {
+      "MAE": 770.7427906178258,
+      "RMSE": 1126.1635941329232,
+      "RMSPE": 18.650008376706435,
+      "R2": 0.9067288376278957
+    }
+  },
+  "baseline_improvement_percent": 60.79293571821294,
+  "test_predictions": 41088,
+  "closed_store_zero_predictions": 5984,
+  "saved_model_verified": true,
+  "official_test_metrics_available": false
+}
