@@ -8,3 +8,9 @@ threadpoolctl==3.8.0
 matplotlib==3.11.2
 seaborn==0.13.2
 pytest==9.2.0
+
+# Dash dashboard
+dash==4.5.2
+dash-bootstrap-components==2.0.4
+plotly==7.1.0
+Flask-Compress==1.26
